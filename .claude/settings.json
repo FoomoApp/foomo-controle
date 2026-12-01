@@ -1,0 +1,18 @@
+{
+  "model": "sonnet",
+  "env": { "CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH": "0" },
+  "permissions": {
+    "deny": [
+      "Edit(./cible/**)", "Write(./cible/**)", "NotebookEdit(./cible/**)",
+      "Bash(git -C cible commit*)", "Bash(git -C cible push*)", "Bash(git -C cible reset*)", "Bash(git -C cible checkout*)",
+      "Bash(git -C cible remote set-url origin*)", "Bash(cd cible*)",
+      "Bash(git push --force*)", "Bash(git push -f*)", "Bash(git push --no-verify*)",
+      "Bash(rm:*)", "Bash(gh pr merge*)", "Bash(gh api*)",
+      "Read(./cible/.env*)", "Read(./cible/**/.env*)",
+      "Bash(supabase*)", "Bash(vercel*)", "Bash(curl*)", "Bash(wget*)",
+      "mcp__Supabase", "mcp__supabase", "mcp__Vercel", "mcp__vercel",
+      "mcp__ac81d8f9-9e2c-4ae6-aeb2-3c3471053ab2", "mcp__38fda836-8437-449a-a9c4-964f600e2651",
+      "Agent", "WebFetch", "WebSearch"
+    ]
+  }
+}
